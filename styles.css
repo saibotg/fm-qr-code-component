@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Outfit";
-  src: local("Outfit"), url("/fonts/Outfit-Regular.ttf");
+  src: local("Outfit"), url("fonts/Outfit-Regular.ttf");
 }
 
 *,
